@@ -31,4 +31,20 @@ I built a personal finance tracker and retirement simulator that combines live c
 | 💵 **Total Savings** | Crypto (`58.1%`) + ETFs (`41.9%`) | **$96,849.26** |
 | 🛡️ **Emergency Fund** | 3-Mo Goal (`$36k`) vs. 10-Mo (`$120k`) | ✅ 3-Mo Met / ⚠️ `$23.1k` Short on 10-Mo |
 | ⏳ **30-Year Forecast** | 95% Confidence Range (`$20k` start) | **$95,595 – $1,281,072** |
-| ⚡ **5- & 10-Year Options** | 95% Confidence Range (`$60k` start) | **$57,091 – $95,196** (5y) / **$6
+| ⚡ **5- & 10-Year Options** | 95% Confidence Range (`$60k` start) | **$57,091 – $95,196** (5y) / **$62,987 – $129,596** (10y) |
+
+---
+
+## 🗂️ Project Structure
+
+```text
+financial_planning_analysis/
+├── 📂 .github/
+│   └── 📂 workflows/
+│       └── ⚙️ static.yml                      # Auto-deploys GitHub Pages on push to main
+├── 📂 notebooks/
+│   └── 📓 financial_planning_analysis.ipynb   # Unit 5 Python & Monte Carlo simulation notebook
+├── 📂 reports/
+│   └── 📄 financial_planning_summary.txt      # Plain-text executive summary of results
+├── 🌐 index.html                              # Interactive Personal Finance & Monte Carlo web app
+└── 📖 README.md                               # Project documentation & live link
