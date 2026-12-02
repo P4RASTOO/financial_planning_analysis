@@ -1,1 +1,10 @@
-
+UNIT 5 — PERSONAL FINANCE & MONTE CARLO PLANNING SUMMARY
+=========================================================
+Repository                  : P4RASTOO/Module_05_Challenge
+Crypto Holdings (CAD)       : 1.2 BTC ($43,837.71) + 5.3 ETH ($12,480.85) = $56,302.26
+Alpaca ETF Portfolio        : 200 AGG ($19,616.00) + 50 SPY ($20,931.00) = $40,547.00
+Total Savings & Investments : $96,849.26 (Crypto 58.1% | Shares 41.9%)
+Emergency Fund Check        : $12,000/mo income -> 3-mo target $36,000.00 (Met) | 10-mo target $120,000.00 ($23,150.74 shortfall)
+30-Year Monte Carlo (500x)  : 95% CI 4.78x–64.05x ($95,594.94 to $1,281,072.08 on $20,000; $143,392.41 to $1,921,608.12 on $30,000)
+5-Year Early Option (500x)  : 95% CI 0.95x–1.59x ($57,091.37 to $95,195.55 on $60,000)
+10-Year Option (500x)       : 95% CI 1.05x–2.16x ($62,986.85 to $129,596.12 on $60,000)
